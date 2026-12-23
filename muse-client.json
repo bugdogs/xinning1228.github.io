@@ -1,5 +1,5 @@
 {
-  "client_id": "https://raw.githubusercontent.com/bugdogs/xinning1228.github.io/main/muse-client.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/bugdogs/xinning1228.github.io@main/muse-client.json",
   "client_name": "Muse",
   "redirect_uris": [
     "https://agent.meta.ai/api/hatch/oauth/callback"
